@@ -48,7 +48,7 @@ This project provides the Unity Shader Graph package, which allows you to create
 
 # You are a sound effects designer, music composer or audio programmer and want to contribute?
 
-Make sure your audio tool of your choice is installed on your machine. Create your assets and don't forget to save them using the [naming conventions](Naming-conventions) for this project. Read the [project layout](Project-layout) page before contributing. We recommend to export audio files to FLAC (**F**ree **L**ossless **A**udio **C**odec, WAV or WAVE (**W**aveform **A**udio **F**ile, uncompressed), lossless compressed) or Ogg ("ogging", lossy compressed).
+Make sure your audio tool of your choice is installed on your machine. Create your assets and don't forget to save them using the [naming conventions](Naming-conventions) for this project. Read the [project layout](Project-layout) page before contributing. We recommend to export audio files to FLAC (**F**ree **L**ossless **A**udio **C**odec, lossless compressed), WAV or WAVE (**W**aveform **A**udio **F**ile, uncompressed) or Ogg ("ogging", lossy compressed).
 
 ## Music
 
